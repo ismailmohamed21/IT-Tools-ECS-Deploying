@@ -1,0 +1,16 @@
+# Dependencies
+**/node_modules
+
+# Git files
+.git
+.gitignore
+
+# Environment files
+.env
+.env.*
+
+# Build output
+dist
+
+# Logs
+*.log
